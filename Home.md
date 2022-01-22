@@ -6,4 +6,4 @@
 
 Все возможности API вы можете найти в списке в правой части страницы.
 
-При возникновении вопросов обращайтесь к (HollowHorizon)[https://vk.com/hollowhorizon].
+При возникновении вопросов обращайтесь к [HollowHorizon](https://vk.com/hollowhorizon).
