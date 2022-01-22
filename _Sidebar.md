@@ -1,4 +1,4 @@
-[Table of Contents](https://github.com/HollowHorizon/HollowCore/wiki)
+[[Table of Contents | Оглавление]](https://github.com/HollowHorizon/HollowCore/wiki)
 
 * English<br/>
 &nbsp;&nbsp;[Connecting Library]
