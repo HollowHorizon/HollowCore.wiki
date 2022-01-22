@@ -1,7 +1,7 @@
 [[Table of Contents | Оглавление]](https://github.com/HollowHorizon/HollowCore/wiki)
 
 * [WIP]English<br/>
-&nbsp;&nbsp;[Connecting Library]<br/>
+&nbsp;&nbsp;[[Connecting Library]](https://github.com/HollowHorizon/HollowCore/wiki/Connecting-HollowCore-to-Your-Project)<br/>
 &nbsp;&nbsp;[Easy Registration]
 
 * Русский<br/>
