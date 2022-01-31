@@ -10,6 +10,8 @@ repositories {
 }
 `
 
+**(указывать перед основным разделом dependencies)**
+
 Теперь перейдите в раздел зависимостей (dependencies) и добавьте туда сам мод: 
 
 Код: `implementation fg.deobf('ru.hollowhorizon:hc:<версия>')`
