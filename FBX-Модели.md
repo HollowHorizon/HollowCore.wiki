@@ -11,3 +11,7 @@
 ![](https://sun9-50.userapi.com/impg/4Jm6cY_xZxtRxEx9YIkKKTp9ge85HqL5ANaPvg/IgklBRVAJ_0.jpg?size=825x149&quality=96&sign=7f4834017aa775183c2204e07a2a9c1c&type)
 
 (подробнее про сами анимации напишу позже, да и на самом GitHub пока кода нету)
+
+Пример (пока без текстуры):
+
+![](https://media.discordapp.net/attachments/857330176106168396/943939412922863686/unknown.png)
