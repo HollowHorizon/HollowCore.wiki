@@ -24,11 +24,13 @@ implementation 'org.jetbrains:annotations:23.0.0'
 ```
 
 И наконец плагины:
+```
 plugins {
     id "org.jetbrains.kotlin.jvm" version "1.7.10"
     id "org.jetbrains.kotlin.plugin.serialization" version "1.7.10"
 }
 apply plugin: 'kotlin'
+```
 
 Сохраните изменения и перезагрузите проект.
 
