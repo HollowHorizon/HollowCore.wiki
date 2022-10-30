@@ -17,11 +17,11 @@ repositories {
 Последняя версия: 1.0
 
 А также несколько зависимостей:
-`
+```
 implementation 'org.jetbrains.kotlin:kotlin-stdlib-jdk8:1.7.10'
 implementation 'org.jetbrains.kotlin:kotlin-reflect:1.7.10'
 implementation 'org.jetbrains:annotations:23.0.0'
-`
+```
 
 И наконец плагины:
 plugins {
@@ -33,9 +33,6 @@ apply plugin: 'kotlin'
 Сохраните изменения и перезагрузите проект.
 
 Теперь, когда вы подключили HollowCore к вашему моду нужно подключить ваш мод к HollowCore :D
-Для этого добавьте аннотацию `@HollowMod("ваш modid")` в главном классе, вместо @Mod от Forge, чтобы указать библиотеке, что вы её используете. А также зайдите в файл mods.toml у укажите modLoader = "hollowforge"
-
-![](https://user-images.githubusercontent.com/78298979/183251941-d3af7448-21e6-4fa7-adce-53fd6b86f69a.png)
-![](https://user-images.githubusercontent.com/78298979/183251985-c1eea930-5840-4db5-9d19-5427f2f064f3.png)
+Для этого добавьте аннотацию `@HollowMod("ваш modid")` в главном классе там же где @Mod от Forge, чтобы указать библиотеке, что вы её используете.
 
 Готово, теперь вы можете использовать всё предоставляемое API из мода, а также Kotlin!
